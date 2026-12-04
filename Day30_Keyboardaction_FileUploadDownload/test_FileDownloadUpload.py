@@ -24,6 +24,7 @@ def test_upload_MultipuleFile(page:Page):
 
     # Uploading multipule file
     page.wait_for_timeout(2000)
+    #need to put multipule files in a list
     files=["Upload\Test1.txt","Upload\Test2.txt"]
     page.locator("#multipleFilesInput").set_input_files(files)
 
